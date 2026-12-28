@@ -1,0 +1,6 @@
+{
+  "name": "Lime XAUUSD Optimizer",
+  "description": "C++ tick-data parameter optimizer and monthly worst-case equity recovery factor report for IS Lime EA on ICTrading XAUUSD (2025–2026).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

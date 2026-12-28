@@ -1,0 +1,47 @@
+; IS Lime EA.mq4 — Optimized Preset (Chart Timeframe: M5)
+; Dataset: ICTrading XAUUSD Real Ticks (2025-01-02 to 2026-12-04, 186,441,182 ticks, 2-digit Point=0.01)
+; Commission Modeled: $7.00/lot round-turn (ICTrading Raw Spread)
+; Result: 23/24 Profitable Months (22/23 Full Months) | median-5-wc-erf: +0.148 | Net: +$12,477.45 | MaxDD: $3,407.73 | PF: 3.88
+; Note: Apply to M5 chart. Set Deposit >= $5,000-$10,000 per 0.01 lot due to max grid depth of 66 orders.
+Risk=0.01
+Risk,F=0
+Risk,1=0.01
+Risk,2=0.0
+Risk,3=0.0
+UseManualLot=true
+Lots=0.01
+Lots,F=0
+Lots,1=0.01
+Lots,2=0.0
+Lots,3=0.0
+StopLoss=15000
+StopLoss,F=1
+StopLoss,1=1000
+StopLoss,2=1000
+StopLoss,3=20000
+TakeProfit=200
+TakeProfit,F=1
+TakeProfit,1=20
+TakeProfit,2=20
+TakeProfit,3=1000
+OpenPoint=12
+OpenPoint,F=1
+OpenPoint,1=5
+OpenPoint,2=5
+OpenPoint,3=100
+OpenTime=270
+OpenTime,F=1
+OpenTime,1=30
+OpenTime,2=30
+OpenTime,3=300
+TimeStart=14
+TimeStart,F=0
+TimeStart,1=0
+TimeStart,2=1
+TimeStart,3=23
+TimeEnd=21
+TimeEnd,F=0
+TimeEnd,1=1
+TimeEnd,2=1
+TimeEnd,3=24
+Magic=2023
